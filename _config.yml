@@ -1,0 +1,11 @@
+# GitHub Pages configuration
+# This file indicates this is a static site ready for GitHub Pages
+
+# Site settings
+title: "Automationsteknolog CV"
+description: "Professional CV showcasing automation technology expertise, projects, and competencies"
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "" # the base hostname & protocol for your site
+
+# Build settings
+# Using plain HTML/CSS (no Jekyll processing needed)
